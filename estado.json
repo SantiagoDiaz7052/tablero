@@ -59,7 +59,7 @@
   ],
   "semana": {
     "titulo": "Semana 15 – 21 dic",
-    "nota": "Foco de la semana: RUT (en pausa: falta la firma de tu papá), visitas y prospección en frío por DM. El cronograma queda sin reajustar por ahora."
+    "nota": "Foco de la semana: RUT (en pausa: falta la firma), visitas y prospección en frío por DM. El cronograma queda sin reajustar por ahora."
   },
   "dias": [
     {
@@ -75,7 +75,7 @@
         },
         {
           "id": "l15-2",
-          "texto": "RUT: dejar listos los documentos cuando esté la firma de tu papá (en pausa)",
+          "texto": "RUT: dejar listos los documentos cuando esté la firma (en pausa)",
           "tipo": "admin",
           "hecho": false
         },
@@ -94,7 +94,7 @@
       "tareas": [
         {
           "id": "l16-1",
-          "texto": "Si llega la firma de tu papá: terminar FT-IIT-2677 y RUT 001 (cita DIAN: jueves 17, 12:45 p.m.)",
+          "texto": "Si llega la firma: terminar FT-IIT-2677 y RUT 001 (cita DIAN: jueves 17, 12:45 p.m.)",
           "tipo": "admin",
           "hecho": false
         },
@@ -113,7 +113,7 @@
       "tareas": [
         {
           "id": "l17-1",
-          "texto": "RUT en DIAN Girardot · 12:45 p.m. (llegar 12:30) · Calle 16 No. 10-51, Barrio Centro · cita 0772026013845 · llevar tarjeta original + copia, FT-IIT-2677 firmado y RUT 001 · EN PAUSA: falta la firma de tu papá",
+          "texto": "RUT en DIAN Girardot · 12:45 p.m. (llegar 12:30) · Calle 16 No. 10-51, Barrio Centro · cita 0772026013845 · llevar tarjeta original + copia, FT-IIT-2677 firmado y RUT 001 · EN PAUSA: falta la firma",
           "tipo": "dura",
           "hecho": false
         },
@@ -222,7 +222,7 @@
       "estado": "descartado",
       "siguiente": "",
       "fecha": "",
-      "notas": "Se cayó el puente: tu papá no va a hablar con el señor ni pasar el contacto. Reunión del 18 cancelada. La demo (carta real, dos sedes) queda lista por si se retoma en frío más adelante."
+      "notas": "Reunión del 18 cancelada: se cayó el contacto que la abría. La demo (carta real, dos sedes) queda lista por si se retoma en frío más adelante."
     },
     {
       "id": "c-tropical",
@@ -353,11 +353,11 @@
   "fechas": [
     {
       "fecha": "16 dic",
-      "texto": "RUT en pausa: falta la firma de tu papá"
+      "texto": "RUT en pausa: falta la firma"
     },
     {
       "fecha": "17 dic",
-      "texto": "RUT 12:45 p.m. · DIAN Girardot — en pausa: falta la firma de tu papá"
+      "texto": "RUT 12:45 p.m. · DIAN Girardot — en pausa: falta la firma"
     },
     {
       "fecha": "17 dic",
@@ -429,7 +429,7 @@
     },
     {
       "fecha": "2026-12-15",
-      "hecho": "El Guacal se cancela: tu papá no pasa el contacto ni va a hablar con el señor; la reunión del 18 se elimina del plan. El RUT queda en pausa hasta que esté su firma. El cronograma queda sin reajustar por ahora; siguiente foco: prospección en frío por DM y la página de Crono Deportivo (otra conversación).",
+      "hecho": "El Guacal se cancela: se cae el contacto que abría la reunión del 18 y se elimina del plan. El RUT queda en pausa hasta que esté la firma. El cronograma queda sin reajustar por ahora; siguiente foco: prospección en frío por DM y la página de Crono Deportivo (otra conversación).",
       "siguiente": "Cuando quieras retomamos el tablero."
     }
   ]
